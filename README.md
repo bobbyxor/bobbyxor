@@ -11,15 +11,15 @@ I'm a young builder from Africa, grinding through code, Web3, and the hustle of 
 
 ## 🏆 Badges
 ## 🏆 Badges
-[![GitHub followers](https://img.shields.io/github/followers/Edcode-bot?style=social)](https://github.com/Edcode-bot)
-[![GitHub stars](https://img.shields.io/github/stars/Edcode-bot?style=social)](https://github.com/Edcode-bot)
-[![Profile Views](https://komarev.com/ghpvc/?username=Edcode-bot&color=brightgreen)](https://github.com/Edcode-bot)
+[![GitHub followers](https://img.shields.io/github/followers/bobbyxor?style=social)](https://github.com/bobbyxor)
+[![GitHub stars](https://img.shields.io/github/stars/bobbyxor?style=social)](https://github.com/bobbyxor)
+[![Profile Views](https://komarev.com/ghpvc/?username=bobbyxor&color=brightgreen)](https://github.com/bobbyxor)
 [![Twitter Follow](https://img.shields.io/twitter/follow/RwegoEdcode?style=social)](https://twitter.com/edcode_9)
 
 [![Web3](https://img.shields.io/badge/Web3-Enthusiast-blueviolet?logo=ethereum)](https://ethereum.org)
 [![AI](https://img.shields.io/badge/AI-Experimenter-orange?logo=openai)](https://openai.com)
 [![Hackathons](https://img.shields.io/badge/Hackathons-Participant-brightgreen?logo=devpost)](https://devpost.com)
-[![Commits](https://img.shields.io/github/commit-activity/m/Edcode-bot?color=success)](https://github.com/Edcode-bot)
+[![Commits](https://img.shields.io/github/commit-activity/m/bobbyxor?color=success)](https://github.com/bobbyxor)
 
 ---
 
@@ -55,7 +55,7 @@ A Web3 group savings dApp on Celo, enabling real cUSD transactions for community
     console.log('Savings circle activated!');
   };
   ```  
-[Repo](https://github.com/Edcode-bot/StableCircle)
+[Repo](https://github.com/bobbyxor/StableCircle)
 
 ### **🎮 Rockchain Duel Arena**  
 Blockchain-infused arcade game with Celo MiniPay rewards—proving Web3 can be fun, not friction. Hackathon darling.  
@@ -71,7 +71,7 @@ Blockchain-infused arcade game with Celo MiniPay rewards—proving Web3 can be f
       }
   }
   ```  
-[Repo](https://github.com/Edcode-bot/RockchainDeulArena)
+[Repo](https://github.com/bobbyxor/RockchainDeulArena)
 
 ### **🧠 Intellitutor AI**  
 Your pocket AI tutor—chat-based learning for self-starters like me. Democratizes education with smarts and simplicity.  
@@ -95,9 +95,9 @@ Your pocket AI tutor—chat-based learning for self-starters like me. Democratiz
 Sleek mobile fintech for effortless daily payments—think Venmo meets Web3, built for speed in emerging markets.  
 - **Essentials:** QR scans + instant transfers • Fiat-to-crypto ramps.  
 - **Why It Matters:** Simplifies remittances for families like mine.  
-[Repo](https://github.com/Edcode-bot/Glide-Pay)
+[Repo](https://github.com/bobbyxor/Glide-Pay)
 
-> *Exploring more? Check my [full repo list](https://github.com/Edcode-bot?tab=repositories) for experiments in Solana NFTs and AI ethics tools.*
+> *Exploring more? Check my [full repo list](https://github.com/bobbyxor?tab=repositories) for experiments in Solana NFTs and AI ethics tools.*
 
 ---
 
@@ -130,7 +130,7 @@ Connect beyond code—let's chat Web3 ethics, AI in education, or just share dev
 ---
 
 ### 📈 Contribution Graph
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Edcode-bot&theme=react-dark&hide_border=true)
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=bobbyxor&theme=react-dark&hide_border=true)
 ---
 
 ## 🎯 Currently Building
