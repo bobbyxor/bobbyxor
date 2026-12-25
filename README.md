@@ -1,3 +1,5 @@
+![0xBobby — Quiet mind. Loud work.](assets/0xbobby-banner.svg)
+
 # Hey, I'm 0xBobby 👋
 
 **Web3 & blockchain developer · Open-source contributor · Builder from Uganda**
@@ -40,7 +42,7 @@ I'm learning by contributing to real projects, understanding their codebases and
 **Data & delivery:** PostgreSQL, Supabase, Git, Vercel  
 **Blockchain:** Ethereum/EVM, Celo, Base
 
-![GitSkins language stack](https://www.gitskins.com/api/section/stack?username=bobbyxor&theme=github-dark&style=aura)
+![My working stack: TypeScript, JavaScript, Solidity, Python, React, Next.js, Node.js, PostgreSQL, Supabase, Git, Vercel, Ethereum, Celo and Base](assets/working-stack.svg)
 
 ## Writing & learning
 
@@ -51,9 +53,7 @@ I share technical notes on smart contracts, blockchain concepts and what I learn
 
 ## Contribution activity
 
-![GitSkins contribution activity](https://www.gitskins.com/api/section/heatmap?username=bobbyxor&theme=github-dark&style=aura)
-
-<sub>Visual cards powered by [GitSkins](https://www.gitskins.com/cards?theme=github-dark&username=bobbyxor), using public GitHub data.</sub>
+[View my contribution graph and recent activity on GitHub](https://github.com/bobbyxor#js-contribution-activity).
 
 ## Let's connect
 
