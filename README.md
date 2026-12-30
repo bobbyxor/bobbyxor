@@ -8,7 +8,7 @@
 
 I'm Rwego Edward, a self-taught developer building at the intersection of blockchain, software engineering and AI. I'm interested in making technology useful in practice, especially in African markets, and learning in public as I build across ecosystems.
 
-[Portfolio](https://rwegoedward.vercel.app/) · [Technical writing](https://bobbyxor.hashnode.dev/) · [GitHub contributions](https://github.com/bobbyxor?tab=overview) · [LinkedIn](https://www.linkedin.com/in/rwego-edward-440052325)
+[Portfolio](https://portfolio.bobbyxor.workers.dev/) · [Technical writing](https://bobbyxor.hashnode.dev/) · [GitHub contributions](https://github.com/bobbyxor?tab=overview) · [LinkedIn](https://www.linkedin.com/in/rwego-edward-440052325)
 
 ## What I work on
 
@@ -21,12 +21,12 @@ I'm Rwego Edward, a self-taught developer building at the intersection of blockc
 
 | Project | What it explores | Explore |
 | --- | --- | --- |
-| **GasMeUp** | Direct funding for Web3 builders on Base and Celo. | [Live app](https://gasmeup-sable.vercel.app/) · [Project notes](https://rwegoedward.vercel.app/projects/gasmeup) |
-| **LughaPro** | A marketplace for African languages and culture, designed to pay creators on Celo. | [Project notes](https://rwegoedward.vercel.app/projects/lughapro) |
+| **GasMeUp** | Direct funding for Web3 builders on Base and Celo. | [Live app](https://gasmeup-sable.vercel.app/) · [Project notes](https://portfolio.bobbyxor.workers.dev/projects/gasmeup) |
+| **LughaPro** | A marketplace for African languages and culture, designed to pay creators on Celo. | [Project notes](https://portfolio.bobbyxor.workers.dev/projects/lughapro) |
 | **GlidePay** | An earlier mobile-first digital finance prototype for Uganda. | [Repository](https://github.com/bobbyxor/Glide-Pay) |
 | **Keyturn** | A stablecoin checkout for digital goods. | [Repository](https://github.com/bobbyxor/keyturn) · [Demo](https://keyturn-five.vercel.app/) |
 
-[Explore my portfolio](https://rwegoedward.vercel.app/) for more of my work and experiments.
+[Explore my portfolio](https://portfolio.bobbyxor.workers.dev/) for more of my work and experiments.
 
 ## Open source
 
@@ -49,7 +49,7 @@ I'm learning by contributing to real projects, understanding their codebases and
 I share technical notes on smart contracts, blockchain concepts and what I learn while building.
 
 - [EIP-712 signatures are valid. That doesn't mean they're safe.](https://bobbyxor.hashnode.dev/eip-712-replay-protection)
-- [More writing on my portfolio](https://rwegoedward.vercel.app/)
+- [More writing on my portfolio](https://portfolio.bobbyxor.workers.dev/)
 
 ## Contribution activity
 
@@ -59,4 +59,4 @@ I share technical notes on smart contracts, blockchain concepts and what I learn
 
 I'm open to collaborating, learning from other builders and contributing to useful open-source projects.
 
-[My portfolio](https://rwegoedward.vercel.app/) · [Hashnode](https://bobbyxor.hashnode.dev/) · [LinkedIn](https://www.linkedin.com/in/rwego-edward-440052325)
+[My portfolio](https://portfolio.bobbyxor.workers.dev/) · [Hashnode](https://bobbyxor.hashnode.dev/) · [LinkedIn](https://www.linkedin.com/in/rwego-edward-440052325)
